@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>あおぞら整体院｜千葉県袖ケ浦市・駅徒歩3分のプライベート整体</title>
+  <meta name="description" content="千葉県袖ケ浦市・JR袖ケ浦駅徒歩3分の「あおぞら整体院」。30代〜50代のデスクワークによる肩こり・腰痛、産後の骨盤ケアに。完全個室・国家資格保有者による丁寧な施術。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Demo Ribbon -->
+  <div class="demo-banner" role="note">
+    <span>Web制作デモサイト：架空店舗「あおぞら整体院」サンプル</span>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="あおぞら整体院 トップへ">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+            <circle cx="14" cy="14" r="13" fill="#2E6F40"/>
+            <path d="M14 6C10.5 10 8.5 13.5 8.5 16.5C8.5 19.5 11 21.5 14 21.5C17 21.5 19.5 19.5 19.5 16.5C19.5 13.5 17.5 10 14 6Z" fill="#FAF8F4"/>
+            <path d="M14 10.5V19.5" stroke="#2E6F40" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">あおぞら整体院</span>
+          <span class="brand-sub">袖ケ浦駅 北口徒歩3分</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="メインナビゲーション">
+        <a href="#concerns">お悩み</a>
+        <a href="#reasons">選ばれる理由</a>
+        <a href="#menu">料金メニュー</a>
+        <a href="#director">院長紹介</a>
+        <a href="#reviews">お客様の声</a>
+        <a href="#access">アクセス</a>
+        <a href="#contact" class="nav-cta">Web予約</a>
+      </nav>
+
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="メニューを開く">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <nav class="mobile-nav" aria-label="モバイルナビゲーション">
+        <a href="#concerns">こんなお悩みありませんか？</a>
+        <a href="#reasons">当院が選ばれる3つの理由</a>
+        <a href="#menu">施術メニュー・料金表</a>
+        <a href="#director">院長プロフィール＆ご挨拶</a>
+        <a href="#reviews">お客様の声</a>
+        <a href="#access">店舗情報・アクセス</a>
+        <a href="#contact" class="mobile-nav-cta">お問い合わせ・Web予約</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. ファーストビュー -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badges">
+            <span class="badge badge-green">JR袖ケ浦駅 徒歩3分</span>
+            <span class="badge badge-outline">完全個室・予約制</span>
+            <span class="badge badge-outline">駐車場2台あり</span>
+          </div>
+          <h1 class="hero-title">
+            根本から整える、<br>
+            あなただけの<span class="highlight">プライベート整体</span>
+          </h1>
+          <p class="hero-lead">
+            30代〜50代のデスクワークによる首・肩こり、慢性的な腰痛に。<br class="pc-only">
+            国家資格保有の院長が、丁寧なカウンセリングと一人ひとりに合わせた施術で、軽やかな毎日を取り戻すお手伝いをいたします。
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-accent btn-lg" data-select-course="初回限定 お試し整体コース（4,980円）">
+              <span>初回限定 4,980円で予約する</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#menu" class="btn btn-outline btn-lg">料金・メニューを見る</a>
+          </div>
+
+          <ul class="hero-trust-list">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              国家資格（柔道整復師）保有
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              バキバキしない優しい施術
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              土曜・日曜も営業（19時まで受付）
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-frame">
+            <img src="images/hero-salon.jpg" alt="あおぞら整体院の清潔で温かみのある完全個室の施術ルーム" width="800" height="450">
+            <div class="hero-image-caption">
+              <span class="caption-dot" aria-hidden="true"></span>
+              木の温もりあふれる完全個室空間
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. こんなお悩みありませんか？ -->
+    <section class="section section-beige" id="concerns">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-en">CONCERNS</span>
+          <h2 class="section-title">こんなお悩みありませんか？</h2>
+          <p class="section-desc">ひとつでも当てはまる方は、身体のバランスが崩れているサインかもしれません。</p>
+        </div>
+
+        <div class="concerns-box">
+          <ul class="concerns-list">
+            <li class="concern-item">
+              <label class="concern-label">
+                <input type="checkbox" class="concern-checkbox">
+                <span class="check-box" aria-hidden="true"></span>
+                <span class="concern-text"><strong>デスクワークの首・肩こり</strong>が慢性化し、夕方になるとつらい</span>
+              </label>
+            </li>
+            <li class="concern-item">
+              <label class="concern-label">
+                <input type="checkbox" class="concern-checkbox">
+                <span class="check-box" aria-hidden="true"></span>
+                <span class="concern-text"><strong>慢性的な腰痛</strong>があり、朝起き上がるときや立ち上がりが重い</span>
+              </label>
+            </li>
+            <li class="concern-item">
+              <label class="concern-label">
+                <input type="checkbox" class="concern-checkbox">
+                <span class="check-box" aria-hidden="true"></span>
+                <span class="concern-text"><strong>産後の骨盤ケア</strong>をしたいが、どこに相談すればいいかわからない</span>
+              </label>
+            </li>
+            <li class="concern-item">
+              <label class="concern-label">
+                <input type="checkbox" class="concern-checkbox">
+                <span class="check-box" aria-hidden="true"></span>
+                <span class="concern-text">その場しのぎのマッサージに通っても、<strong>数日で元に戻ってしまう</strong></span>
+              </label>
+            </li>
+            <li class="concern-item">
+              <label class="concern-label">
+                <input type="checkbox" class="concern-checkbox">
+                <span class="check-box" aria-hidden="true"></span>
+                <span class="concern-text">眼精疲労や肩の張りからくる<strong>頭痛・だるさ</strong>に悩んでいる</span>
+              </label>
+            </li>
+            <li class="concern-item">
+              <label class="concern-label">
+                <input type="checkbox" class="concern-checkbox">
+                <span class="check-box" aria-hidden="true"></span>
+                <span class="concern-text">周りの目を気にせず、<strong>静かな個室でじっくり相談</strong>しながら受けたい</span>
+              </label>
+            </li>
+          </ul>
+
+          <div class="concerns-footer">
+            <p class="concerns-count" id="concernStatus">気になる項目をタップしてチェックしてみてください</p>
+            <p class="concerns-promise">
+              そのつらさ、我慢しないでください。<br>
+              <strong>あおぞら整体院</strong>が「痛みの根本原因」から丁寧にアプローチします。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 当院が選ばれる3つの理由 -->
+    <section class="section" id="reasons">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-en">3 REASONS</span>
+          <h2 class="section-title">当院が選ばれる3つの理由</h2>
+          <p class="section-desc">袖ケ浦市の皆さまに安心して通っていただける理由があります。</p>
+        </div>
+
+        <div class="reasons-grid">
+          <article class="reason-card">
+            <div class="reason-num">01</div>
+            <div class="reason-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#2E6F40" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                <path d="M8 10h8"/><path d="M8 14h4"/>
+              </svg>
+            </div>
+            <h3 class="reason-title">丁寧なカウンセリング</h3>
+            <p class="reason-text">
+              初回は約20分かけて生活習慣やお仕事中の姿勢までしっかりヒアリング。痛みのある場所だけでなく、全身の歪みや動きを検査し、分かりやすくご説明します。
+            </p>
+          </article>
+
+          <article class="reason-card">
+            <div class="reason-num">02</div>
+            <div class="reason-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#2E6F40" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                <polyline points="9 22 9 12 15 12 15 22"/>
+              </svg>
+            </div>
+            <h3 class="reason-title">完全個室・予約制</h3>
+            <p class="reason-text">
+              他のお客様と顔を合わせることのない完全プライベート空間です。待ち時間もなく、お身体のお悩みや産後のデリケートなご相談も安心してお話しいただけます。
+            </p>
+          </article>
+
+          <article class="reason-card">
+            <div class="reason-num">03</div>
+            <div class="reason-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#2E6F40" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <polyline points="9 12 11 14 15 10"/>
+              </svg>
+            </div>
+            <h3 class="reason-title">国家資格保有者による施術</h3>
+            <p class="reason-text">
+              解剖学・生理学を修めた国家資格（柔道整復師）を持つ院長が毎回担当。強い力で無理に鳴らす施術ではなく、深層筋と関節を優しく整える安全な整体です。
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 施術メニュー・料金表 -->
+    <section class="section section-beige" id="menu">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-en">MENU &amp; PRICE</span>
+          <h2 class="section-title">施術メニュー・料金表</h2>
+          <p class="section-desc">明朗会計で安心。無理な回数券の販売や勧誘は一切いたしません。</p>
+        </div>
+
+        <!-- 初回限定お試しコース -->
+        <div class="pricing-featured">
+          <div class="featured-ribbon">初めての方限定・1日2名様まで</div>
+          <div class="featured-inner">
+            <div class="featured-info">
+              <span class="course-tag">まずは違いを実感したい方へ</span>
+              <h3 class="featured-title">初回限定 お試し整体コース</h3>
+              <p class="featured-time">所要時間：約60分（カウンセリング・姿勢検査 ＋ オーダーメイド整体）</p>
+              <p class="featured-desc">
+                あなたの肩こり・腰痛の「本当の原因」を特定し、優しく全身を整えます。施術後にはご自宅でできる簡単なセルフケアもお伝えします。
+              </p>
+            </div>
+            <div class="featured-price-box">
+              <div class="regular-price">通常価格 7,700円（税込）</div>
+              <div class="special-price">
+                <span class="special-label">初回限定</span>
+                <span class="price-num">4,980</span>
+                <span class="price-unit">円<small>（税込）</small></span>
+              </div>
+              <a href="#contact" class="btn btn-accent btn-block" data-select-course="初回限定 お試し整体コース（4,980円）">
+                このコースで予約する
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 通常コース -->
+        <div class="pricing-grid">
+          <article class="price-card">
+            <div class="price-card-head">
+              <span class="price-badge">人気No.1</span>
+              <h3 class="price-card-title">根本改善 整体コース</h3>
+              <p class="price-card-time">施術時間：約45分</p>
+            </div>
+            <div class="price-card-price">
+              <span class="amount">6,600</span><span class="unit">円（税込）</span>
+            </div>
+            <p class="price-card-desc">
+              デスクワークによる首・肩こり、慢性的な腰痛を根本からケアする基本コース。姿勢バランスを整え、疲れにくい身体へ導きます。
+            </p>
+            <a href="#contact" class="btn btn-outline btn-block" data-select-course="根本改善 整体コース（6,600円）">予約フォームへ</a>
+          </article>
+
+          <article class="price-card">
+            <div class="price-card-head">
+              <span class="price-badge badge-soft">女性に人気</span>
+              <h3 class="price-card-title">産後骨盤ケアコース</h3>
+              <p class="price-card-time">施術時間：約45分</p>
+            </div>
+            <div class="price-card-price">
+              <span class="amount">6,600</span><span class="unit">円（税込）</span>
+            </div>
+            <p class="price-card-desc">
+              産後1ヶ月〜OK。出産で開いた骨盤や抱っこによる腰・肩の負担をソフトな手技で整えます。ベビーカーでのご来院も大歓迎です。
+            </p>
+            <a href="#contact" class="btn btn-outline btn-block" data-select-course="産後骨盤ケアコース（6,600円）">予約フォームへ</a>
+          </article>
+
+          <article class="price-card">
+            <div class="price-card-head">
+              <span class="price-badge badge-soft">しっかり全身</span>
+              <h3 class="price-card-title">プレミアム全身調整</h3>
+              <p class="price-card-time">施術時間：約70分</p>
+            </div>
+            <div class="price-card-price">
+              <span class="amount">8,800</span><span class="unit">円（税込）</span>
+            </div>
+            <p class="price-card-desc">
+              首・肩・腰のつらさに加え、自律神経の乱れや眼精疲労・ヘッドスパも含めた贅沢なロングコース。月1回のメンテナンスにも最適です。
+            </p>
+            <a href="#contact" class="btn btn-outline btn-block" data-select-course="プレミアム全身調整（8,800円）">予約フォームへ</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 院長プロフィール＆ご挨拶 -->
+    <section class="section" id="director">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-en">DIRECTOR</span>
+          <h2 class="section-title">院長プロフィール＆ご挨拶</h2>
+        </div>
+
+        <div class="director-card">
+          <div class="director-photo">
+            <img src="images/director.jpg" alt="あおぞら整体院 院長 佐藤健太" width="480" height="640">
+          </div>
+          <div class="director-body">
+            <div class="director-meta">
+              <span class="director-role">あおぞら整体院 院長</span>
+              <h3 class="director-name">佐藤 健太 <small>（さとう けんた）</small></h3>
+              <ul class="director-creds">
+                <li>柔道整復師（厚生労働大臣認定 国家資格）</li>
+                <li>施術歴14年／のべ施術実績 22,000件以上</li>
+                <li>千葉県袖ケ浦市在住・二児の父</li>
+              </ul>
+            </div>
+
+            <div class="director-message">
+              <p>
+                はじめまして、院長の佐藤です。これまで都内および千葉県内の整骨院・整形外科リハビリ室で14年間、多くの患者様のお身体と向き合ってまいりました。
+              </p>
+              <p>
+                「忙しくて自分のケアを後回しにしてしまう30代〜50代の方に、袖ケ浦で安心して通える場所を作りたい」という想いから、完全個室の『あおぞら整体院』を開院いたしました。
+              </p>
+              <p>
+                痛みやこりの原因は、人それぞれの生活リズムや姿勢のクセに隠れています。マニュアル通りの施術ではなく、あなたの今の状態に寄り添った丁寧な施術をお約束します。まずはお気軽にご相談ください。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. お客様の声 -->
+    <section class="section section-beige" id="reviews">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-en">REVIEWS</span>
+          <h2 class="section-title">お客様の声</h2>
+          <p class="section-desc">当院をご利用いただいた皆さまから届いたお声をご紹介します。</p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-head">
+              <div class="review-avatar" aria-hidden="true">40代<br>男性</div>
+              <div>
+                <span class="review-tag">デスクワーク・首肩こり</span>
+                <div class="review-stars" aria-label="評価 5つ星中5つ星">★★★★★</div>
+              </div>
+            </div>
+            <h3 class="review-title">「夕方の頭痛と肩の重さが楽になり、仕事に集中できるようになりました」</h3>
+            <p class="review-text">
+              SEという仕事柄、1日10時間以上パソコンに向かっています。強いマッサージで揉み返しが起きやすかったのですが、こちらはとても優しい施術なのに、終わった後の首の軽さに驚きました。駅近で仕事帰りにも通いやすいです。
+            </p>
+            <p class="review-author">袖ケ浦市在住・T.K様（40代男性・会社員）</p>
+          </article>
+
+          <article class="review-card">
+            <div class="review-head">
+              <div class="review-avatar avatar-warm" aria-hidden="true">30代<br>女性</div>
+              <div>
+                <span class="review-tag">産後の骨盤ケア・腰痛</span>
+                <div class="review-stars" aria-label="評価 5つ星中5つ星">★★★★★</div>
+              </div>
+            </div>
+            <h3 class="review-title">「完全個室なので安心！抱っこで限界だった腰がスッキリしました」</h3>
+            <p class="review-text">
+              出産後から腰の痛みと骨盤のグラつきが気になり来院しました。完全個室で他の人の目がないのが本当にありがたいです。佐藤先生の説明もわかりやすく、教えてもらった隙間時間のストレッチも毎日続けられています。
+            </p>
+            <p class="review-author">木更津市在住・M.S様（30代女性・主婦）</p>
+          </article>
+
+          <article class="review-card">
+            <div class="review-head">
+              <div class="review-avatar" aria-hidden="true">50代<br>女性</div>
+              <div>
+                <span class="review-tag">慢性的な腰痛・姿勢</span>
+                <div class="review-stars" aria-label="評価 5つ星中5つ星">★★★★★</div>
+              </div>
+            </div>
+            <h3 class="review-title">「長年の腰痛の原因がわかり、朝の起き上がりが怖くなくなりました」</h3>
+            <p class="review-text">
+              何年も腰痛と付き合ってきましたが、最初のカウンセリングで姿勢のクセを指摘され目から鱗でした。院内は明るく清潔で、リラックスして受けられます。無理な勧誘もなく、自分のペースで月1〜2回お世話になっています。
+            </p>
+            <p class="review-author">袖ケ浦市在住・Y.H様（50代女性・事務職）</p>
+          </article>
+        </div>
+        <p class="reviews-note">※掲載内容はデモ用の架空レビューです。個人の感想であり、効果を保証するものではありません。</p>
+      </div>
+    </section>
+
+    <!-- 7. 店舗情報・アクセス -->
+    <section class="section" id="access">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-en">ACCESS &amp; INFO</span>
+          <h2 class="section-title">店舗情報・アクセス</h2>
+          <p class="section-desc">JR袖ケ浦駅 北口から徒歩3分。お車でもお越しいただけます。</p>
+        </div>
+
+        <div class="access-grid">
+          <div class="access-info">
+            <dl class="info-table">
+              <div class="info-row">
+                <dt>院名</dt>
+                <dd>あおぞら整体院</dd>
+              </div>
+              <div class="info-row">
+                <dt>住所</dt>
+                <dd>〒299-0269<br>千葉県袖ケ浦市袖ケ浦駅前1-12-8 あおぞらビル2F<br><small class="muted">（※デモサイト用の架空住所です）</small></dd>
+              </div>
+              <div class="info-row">
+                <dt>アクセス</dt>
+                <dd>JR内房線「袖ケ浦駅」北口より徒歩3分</dd>
+              </div>
+              <div class="info-row">
+                <dt>営業時間</dt>
+                <dd>9:00〜20:00（最終受付 19:00）<br><small class="muted">※土日も通常営業しております</small></dd>
+              </div>
+              <div class="info-row">
+                <dt>定休日</dt>
+                <dd>水曜日・祝日</dd>
+              </div>
+              <div class="info-row">
+                <dt>駐車場</dt>
+                <dd>専用駐車場 2台完備（ビル裏手・No.3, No.4）</dd>
+              </div>
+              <div class="info-row">
+                <dt>電話番号</dt>
+                <dd><a href="tel:0438-00-0000" class="tel-link">0438-00-0000</a> <small class="muted">（デモ用番号）</small></dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="access-map-wrap">
+            <div class="map-frame">
+              <iframe
+                title="あおぞら整体院 周辺地図（JR袖ケ浦駅周辺）"
+                src="https://maps.google.com/maps?q=%E8%A2%96%E3%82%B1%E6%B5%A6%E9%A7%85&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+              <div class="map-overlay-card">
+                <strong>JR袖ケ浦駅 北口より徒歩3分</strong>
+                <span>専用駐車場2台あり／目印は1Fの緑の看板です</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. お問い合わせ・予約フォーム -->
+    <section class="section section-beige" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-en">RESERVATION</span>
+          <h2 class="section-title">お問い合わせ・Web予約</h2>
+          <p class="section-desc">24時間受付中。下記フォームに必要事項をご入力のうえ送信してください。</p>
+        </div>
+
+        <div class="form-card">
+          <form id="reservationForm" novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="name" class="form-label">お名前 <span class="req">必須</span></label>
+                <input type="text" id="name" name="name" class="form-input" placeholder="例：山田 太郎" required>
+              </div>
+
+              <div class="form-group">
+                <label for="contactInfo" class="form-label">お電話番号 または メールアドレス <span class="req">必須</span></label>
+                <input type="text" id="contactInfo" name="contactInfo" class="form-input" placeholder="例：090-1234-5678" required>
+              </div>
+
+              <div class="form-group form-full">
+                <label for="course" class="form-label">ご希望のコース</label>
+                <select id="course" name="course" class="form-input">
+                  <option value="初回限定 お試し整体コース（4,980円）">初回限定 お試し整体コース（4,980円）</option>
+                  <option value="根本改善 整体コース（6,600円）">根本改善 整体コース（6,600円）</option>
+                  <option value="産後骨盤ケアコース（6,600円）">産後骨盤ケアコース（6,600円）</option>
+                  <option value="プレミアム全身調整（8,800円）">プレミアム全身調整（8,800円）</option>
+                  <option value="まずは相談して決めたい">まずは相談して決めたい</option>
+                </select>
+              </div>
+
+              <div class="form-group form-group-row">
+                <div>
+                  <label for="preferredDate" class="form-label">ご希望日 <span class="req">必須</span></label>
+                  <input type="date" id="preferredDate" name="preferredDate" class="form-input" required>
+                </div>
+                <div>
+                  <label for="preferredTime" class="form-label">ご希望時間帯</label>
+                  <select id="preferredTime" name="preferredTime" class="form-input">
+                    <option value="午前（9:00〜12:00）">午前（9:00〜12:00）</option>
+                    <option value="午後（13:00〜17:00）">午後（13:00〜17:00）</option>
+                    <option value="夕方・夜（17:00〜19:00）">夕方・夜（17:00〜19:00）</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group form-full">
+                <label for="message" class="form-label">お悩み・ご相談内容</label>
+                <textarea id="message" name="message" class="form-input form-textarea" rows="4" placeholder="例：デスクワークで右肩と腰がつらいです。駐車場の利用を希望します。"></textarea>
+              </div>
+            </div>
+
+            <div class="form-error" id="formError" role="alert" hidden></div>
+
+            <div class="form-submit-wrap">
+              <button type="submit" class="btn btn-accent btn-lg btn-submit">
+                この内容で予約リクエストを送る
+              </button>
+              <p class="form-note">※こちらは動作確認用のダミーフォームです。実際の送信・予約確定は行われません。</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-name">あおぞら整体院</p>
+        <p class="footer-address">千葉県袖ケ浦市袖ケ浦駅前1-12-8 あおぞらビル2F<br>営業時間 9:00〜20:00（水曜・祝日定休）</p>
+      </div>
+      <div class="footer-links">
+        <a href="#concerns">お悩み</a>
+        <a href="#reasons">3つの理由</a>
+        <a href="#menu">料金表</a>
+        <a href="#director">院長紹介</a>
+        <a href="#access">アクセス</a>
+        <a href="#contact">Web予約</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 あおぞら整体院（デモサイト）. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Floating Bottom CTA (Mobile-first always visible) -->
+  <div class="floating-cta" role="region" aria-label="クイック予約バー">
+    <div class="floating-cta-inner">
+      <button type="button" class="cta-btn cta-line" id="lineCtaBtn">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/>
+        </svg>
+        <span>LINEで簡単予約</span>
+      </button>
+      <a href="tel:0438-00-0000" class="cta-btn cta-tel" id="telCtaBtn">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+        </svg>
+        <span>電話する</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Demo Modal (Reservation Confirmation / LINE Demo) -->
+  <div class="modal-backdrop" id="demoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="閉じる">&times;</button>
+      <div class="modal-icon" id="modalIcon" aria-hidden="true">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#2E6F40" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+          <polyline points="22 4 12 14.01 9 11.01"/>
+        </svg>
+      </div>
+      <h3 class="modal-title" id="modalTitle">予約リクエストを受け付けました（デモ表示）</h3>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-primary btn-block" id="modalOkBtn">閉じる</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

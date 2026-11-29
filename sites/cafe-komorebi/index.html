@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>古民家カフェ こもれび｜千葉県木更津市・駐車場8台の自家焙煎珈琲＆季節のタルト</title>
+  <meta name="description" content="千葉県木更津市・専用駐車場8台完備の「古民家カフェ こもれび」。自家焙煎コーヒーと手作り季節のタルトが人気。落ち着いた木目調の店内で、30代〜50代女性のランチやカフェタイムに最適な大人の隠れ家カフェです。">
+
+  <!-- OGP -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="古民家カフェ こもれび｜千葉県木更津市・自家焙煎珈琲＆季節のタルト">
+  <meta property="og:description" content="木の温もりと珈琲の香りに包まれる、大人の隠れ家カフェ。自家焙煎コーヒーと手作り季節のタルトをご用意しております。専用駐車場8台完備。">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="古民家カフェ こもれび">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- 構造化データ (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "古民家カフェ こもれび",
+    "description": "千葉県木更津市の自家焙煎コーヒーと手作り季節のタルトが人気の古民家カフェ。専用駐車場8台完備。",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "木更津市ほたる野2-14-6",
+      "addressLocality": "木更津市",
+      "addressRegion": "千葉県",
+      "postalCode": "292-0038",
+      "addressCountry": "JP"
+    },
+    "telephone": "0438-00-1122",
+    "servesCuisine": "カフェ, 自家焙煎コーヒー, ランチ, ケーキ・タルト",
+    "priceRange": "¥1,000〜¥2,000",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "10:30",
+        "closes": "17:30"
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Demo Ribbon -->
+  <div class="demo-banner" role="note">
+    <span>Web制作デモサイト：架空店舗「古民家カフェ こもれび」サンプル</span>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="古民家カフェ こもれび トップへ">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+            <circle cx="14" cy="14" r="13" fill="#5C3A21"/>
+            <path d="M8.5 13H18.5V16.5C18.5 19.2 16.3 21.5 13.5 21.5C10.7 21.5 8.5 19.2 8.5 16.5V13Z" fill="#FFFDF9"/>
+            <path d="M18.5 14H19.8C20.9 14 21.8 14.9 21.8 16C21.8 17.1 20.9 18 19.8 18H18.5" stroke="#FFFDF9" stroke-width="1.6"/>
+            <path d="M11.5 8.5C11.5 9.5 12.3 10 12.3 11" stroke="#E07A2B" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M15.2 7.5C15.2 8.7 16 9.3 16 10.5" stroke="#E07A2B" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">古民家カフェ こもれび</span>
+          <span class="brand-sub">千葉県木更津市・駐車場8台完備</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="メインナビゲーション">
+        <a href="#concerns">こんな方へ</a>
+        <a href="#reasons">3つのこだわり</a>
+        <a href="#menu">メニュー</a>
+        <a href="#owner">オーナー挨拶</a>
+        <a href="#reviews">お客様の声</a>
+        <a href="#access">アクセス</a>
+        <a href="#contact" class="nav-cta">お席を予約</a>
+      </nav>
+
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="メニューを開く">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <nav class="mobile-nav" aria-label="モバイルナビゲーション">
+        <a href="#concerns">こんなお時間、お探しではありませんか？</a>
+        <a href="#reasons">こもれびが選ばれる3つのこだわり</a>
+        <a href="#menu">ランチ＆カフェメニュー</a>
+        <a href="#owner">オーナー兼パティシエ ご挨拶</a>
+        <a href="#reviews">お客様の声</a>
+        <a href="#access">店舗情報・アクセス</a>
+        <a href="#contact" class="mobile-nav-cta">お席のご予約・お問い合わせ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. ファーストビュー -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badges">
+            <span class="badge badge-primary">千葉県木更津市</span>
+            <span class="badge badge-outline">専用駐車場 8台あり</span>
+            <span class="badge badge-outline">自家焙煎珈琲＆季節タルト</span>
+          </div>
+          <h1 class="hero-title">
+            木の温もりと珈琲の香りに包まれる、<br>
+            <span class="highlight">大人の隠れ家カフェ</span>
+          </h1>
+          <p class="hero-lead">
+            築60年の古民家をリノベーションした落ち着いた木目調の店内。<br class="pc-only">
+            丁寧にハンドドリップした自家焙煎コーヒーと、旬の果実を使った手作りタルトで、ほっと心がほどけるひとときをお過ごしください。
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-accent btn-lg" data-select-course="週替わり古民家ランチ＋選べるタルトセット（1,680円）">
+              <span>お席を予約する</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#menu" class="btn btn-outline btn-lg">メニューを見る</a>
+          </div>
+
+          <ul class="hero-trust-list">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              毎朝焼きたて季節のタルト
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              広々停めやすい駐車場8台
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              おひとり様・女子会ランチ歓迎
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-frame">
+            <img src="images/hero.jpg" alt="古民家カフェ こもれびの木目調の店内と自家焙煎コーヒー・季節のタルト" width="800" height="450">
+            <div class="hero-image-caption">
+              <span class="caption-dot" aria-hidden="true"></span>
+              木漏れ日が差し込む、くつろぎの古民家空間
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. こんなお時間、お探しではありませんか？ -->
+    <section class="section section-beige" id="concerns">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-en">FOR YOU</span>
+          <h2 class="section-title">こんなお時間、お探しではありませんか？</h2>
+          <p class="section-desc">日々の忙しさを少し忘れて、自分へのご褒美時間を過ごしたい方へ。</p>
+        </div>
+
+        <div class="concerns-box">
+          <ul class="concerns-list">
+            <li class="concern-item">
+              <label class="concern-label">
+                <input type="checkbox" class="concern-checkbox">
+                <span class="check-box" aria-hidden="true"></span>
+                <span class="concern-text">周りが騒がしすぎず、<strong>落ち着いた雰囲気で友人とおしゃべり</strong>したい</span>
+              </label>
+            </li>
+            <li class="concern-item">
+              <label class="concern-label">
+                <input type="checkbox" class="concern-checkbox">
+                <span class="check-box" aria-hidden="true"></span>
+                <span class="concern-text">市販の甘いケーキではなく、<strong>甘さ控えめで素材の味を感じる手作りタルト</strong>が食べたい</span>
+              </label>
+            </li>
+            <li class="concern-item">
+              <label class="concern-label">
+                <input type="checkbox" class="concern-checkbox">
+                <span class="check-box" aria-hidden="true"></span>
+                <span class="concern-text">香り豊かな<strong>本格自家焙煎コーヒー</strong>をゆっくり味わいたい</span>
+              </label>
+            </li>
+            <li class="concern-item">
+              <label class="concern-label">
+                <input type="checkbox" class="concern-checkbox">
+                <span class="check-box" aria-hidden="true"></span>
+                <span class="concern-text">車で行きやすく、<strong>駐車スペースに余裕があるカフェ</strong>を探している</span>
+              </label>
+            </li>
+            <li class="concern-item">
+              <label class="concern-label">
+                <input type="checkbox" class="concern-checkbox">
+                <span class="check-box" aria-hidden="true"></span>
+                <span class="concern-text">家事や仕事の合間に、<strong>ひとりでも気兼ねなく過ごせる場所</strong>がほしい</span>
+              </label>
+            </li>
+            <li class="concern-item">
+              <label class="concern-label">
+                <input type="checkbox" class="concern-checkbox">
+                <span class="check-box" aria-hidden="true"></span>
+                <span class="concern-text">野菜たっぷりの<strong>体にやさしいランチ</strong>と食後のデザートを楽しみたい</span>
+              </label>
+            </li>
+          </ul>
+
+          <div class="concerns-footer">
+            <p class="concerns-count" id="concernStatus">気になる項目をタップしてチェックしてみてください</p>
+            <p class="concerns-promise">
+              そんな大人のくつろぎ時間を、木更津の<strong>「古民家カフェ こもれび」</strong>でお届けします。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. こもれびが選ばれる3つのこだわり -->
+    <section class="section" id="reasons">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-en">3 REASONS</span>
+          <h2 class="section-title">こもれびが選ばれる3つのこだわり</h2>
+          <p class="section-desc">30代〜50代の女性を中心に、何度でも通いたくなる心地よさを大切にしています。</p>
+        </div>
+
+        <div class="reasons-grid">
+          <article class="reason-card">
+            <div class="reason-num">01</div>
+            <div class="reason-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#5C3A21" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 8h1a4 4 0 1 1 0 8h-1"/>
+                <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+                <line x1="6" y1="2" x2="6" y2="4"/>
+                <line x1="10" y1="2" x2="10" y2="4"/>
+                <line x1="14" y1="2" x2="14" y2="4"/>
+              </svg>
+            </div>
+            <h3 class="reason-title">丁寧な自家焙煎コーヒー</h3>
+            <p class="reason-text">
+              厳選した生豆を店内の小型焙煎機で少量ずつ丁寧に焙煎。雑味がなく、冷めても美味しいまろやかな味わいを、ご注文ごとにハンドドリップでお淹れします。
+            </p>
+          </article>
+
+          <article class="reason-card">
+            <div class="reason-num">02</div>
+            <div class="reason-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#5C3A21" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/>
+                <path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/>
+                <path d="M2 21h20"/>
+                <path d="M7 8v3"/><path d="M12 8v3"/><path d="M17 8v3"/>
+              </svg>
+            </div>
+            <h3 class="reason-title">手作り季節のタルト</h3>
+            <p class="reason-text">
+              千葉県産の旬のフルーツや国産バターを使い、毎朝キッチンで焼き上げるサクサク生地のタルト。甘さを抑えた上品な味わいで、食後でもペロリと召し上がれます。
+            </p>
+          </article>
+
+          <article class="reason-card">
+            <div class="reason-num">03</div>
+            <div class="reason-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#5C3A21" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                <polyline points="9 22 9 12 15 12 15 22"/>
+              </svg>
+            </div>
+            <h3 class="reason-title">木目調の癒やし空間＆駐車場8台</h3>
+            <p class="reason-text">
+              太い梁と温かな木目が美しい古民家空間は、席同士の間隔を広めに確保。敷地内に停めやすい専用駐車場を8台分ご用意しているため、お車でのご来店も安心です。
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ランチ＆カフェメニュー -->
+    <section class="section section-beige" id="menu">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-en">MENU &amp; PRICE</span>
+          <h2 class="section-title">ランチ＆カフェメニュー</h2>
+          <p class="section-desc">旬の食材を使ったランチと、こだわりの珈琲・手作りスイーツをお楽しみください。</p>
+        </div>
+
+        <!-- 人気No.1セット -->
+        <div class="pricing-featured">
+          <div class="featured-ribbon">ランチ人気No.1・数量限定</div>
+          <div class="featured-inner">
+            <div class="featured-info">
+              <span class="course-tag">お食事もスイーツも大満足</span>
+              <h3 class="featured-title">週替わり古民家ランチ＋選べるタルトセット</h3>
+              <p class="featured-time">ご提供時間：11:00〜14:30（ラストオーダー 14:00）</p>
+              <p class="featured-desc">
+                地元・木更津の採れたて野菜をたっぷり使った週替わりプレートに、お好みの手作り季節タルトと自家焙煎コーヒー（または紅茶）が付いた一番人気のセットです。
+              </p>
+            </div>
+            <div class="featured-price-box">
+              <div class="regular-price">単品合計 1,960円相当</div>
+              <div class="special-price">
+                <span class="special-label">セット価格</span>
+                <span class="price-num">1,680</span>
+                <span class="price-unit">円<small>（税込）</small></span>
+              </div>
+              <a href="#contact" class="btn btn-accent btn-block" data-select-course="週替わり古民家ランチ＋選べるタルトセット（1,680円）">
+                このメニューで席を予約
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 通常メニュー -->
+        <div class="pricing-grid">
+          <article class="price-card">
+            <div class="price-card-head">
+              <span class="price-badge">カフェタイム人気</span>
+              <h3 class="price-card-title">季節のタルト＆珈琲セット</h3>
+              <p class="price-card-time">終日ご提供（売切れ次第終了）</p>
+            </div>
+            <div class="price-card-price">
+              <span class="amount">1,180</span><span class="unit">円（税込）</span>
+            </div>
+            <p class="price-card-desc">
+              ショーケースから選べる本日の手作りタルト1品と、豆の種類が選べる自家焙煎ハンドドリップコーヒーの贅沢なケーキセットです。
+            </p>
+            <a href="#contact" class="btn btn-outline btn-block" data-select-course="季節のタルト＆珈琲セット（1,180円）">予約フォームへ</a>
+          </article>
+
+          <article class="price-card">
+            <div class="price-card-head">
+              <span class="price-badge badge-soft">ヘルシーランチ</span>
+              <h3 class="price-card-title">自家製キッシュプレート</h3>
+              <p class="price-card-time">ランチタイム 11:00〜14:30</p>
+            </div>
+            <div class="price-card-price">
+              <span class="amount">1,350</span><span class="unit">円（税込）</span>
+            </div>
+            <p class="price-card-desc">
+              旬の野菜とベーコンをたっぷり焼き込んだ特製キッシュ、季節のポタージュ、彩りサラダ、自家製フォカッチャの軽やかなランチです。
+            </p>
+            <a href="#contact" class="btn btn-outline btn-block" data-select-course="自家製キッシュプレート（1,350円）">予約フォームへ</a>
+          </article>
+
+          <article class="price-card">
+            <div class="price-card-head">
+              <span class="price-badge badge-soft">テイクアウト可</span>
+              <h3 class="price-card-title">自家焙煎コーヒー各種</h3>
+              <p class="price-card-time">終日ご提供／豆の販売あり</p>
+            </div>
+            <div class="price-card-price">
+              <span class="amount">580</span><span class="unit">円〜（税込）</span>
+            </div>
+            <p class="price-card-desc">
+              香り高い「こもれびブレンド（中深煎り）」のほか、エチオピアやグアテマラなどのシングルオリジン、カフェインレスもご用意しています。
+            </p>
+            <a href="#contact" class="btn btn-outline btn-block" data-select-course="カフェ利用（席のみ予約）">お席のみ予約する</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. オーナー兼パティシエ ご挨拶 -->
+    <section class="section" id="owner">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-en">OWNER &amp; PATISSIER</span>
+          <h2 class="section-title">オーナーご挨拶</h2>
+        </div>
+
+        <div class="director-card">
+          <div class="director-photo">
+            <img src="images/owner.jpg" alt="古民家カフェ こもれび オーナー 高橋美咲" width="480" height="640">
+          </div>
+          <div class="director-body">
+            <div class="director-meta">
+              <span class="director-role">古民家カフェ こもれび オーナー／パティシエ</span>
+              <h3 class="director-name">高橋 美咲 <small>（たかはし みさき）</small></h3>
+              <ul class="director-creds">
+                <li>製菓衛生師・コーヒーマイスター資格保有</li>
+                <li>都内洋菓子店・ロースタリーカフェで12年勤務</li>
+                <li>千葉県木更津市出身</li>
+              </ul>
+            </div>
+
+            <div class="director-message">
+              <p>
+                こんにちは、オーナーの高橋です。都内のパティスリーや自家焙煎カフェでの経験を経て、地元・木更津に「大人がほっと一息つける居場所を作りたい」という想いから『古民家カフェ こもれび』を開きました。
+              </p>
+              <p>
+                仕事や家事・育児で忙しい毎日の中で、美味しい珈琲と丁寧に作ったタルトを味わいながら、少しだけ肩の力を抜いていただける空間を目指しています。
+              </p>
+              <p>
+                お友だちとの楽しいランチにも、おひとりでの静かな読書タイムにも。木の香りとともに、皆さまのお越しを心よりお待ちしております。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. お客様の声 -->
+    <section class="section section-beige" id="reviews">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-en">REVIEWS</span>
+          <h2 class="section-title">お客様の声</h2>
+          <p class="section-desc">ご来店いただいたお客様から寄せられた嬉しいお声をご紹介します。</p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-head">
+              <div class="review-avatar" aria-hidden="true">40代<br>女性</div>
+              <div>
+                <span class="review-tag">ランチ＆タルト利用</span>
+                <div class="review-stars" aria-label="評価 5つ星中5つ星">★★★★★</div>
+              </div>
+            </div>
+            <h3 class="review-title">「木の温もりに癒やされ、タルトも珈琲も感動の美味しさでした」</h3>
+            <p class="review-text">
+              友人とのランチで初めて伺いました。週替わりランチはお野菜が甘くてボリュームもちょうど良く、食後の季節のタルトはサクサクで絶品！駐車場が広くて停めやすいのも、車移動の私にはとてもありがたかったです。
+            </p>
+            <p class="review-author">木更津市在住・A.M様（40代女性）</p>
+          </article>
+
+          <article class="review-card">
+            <div class="review-head">
+              <div class="review-avatar avatar-warm" aria-hidden="true">30代<br>女性</div>
+              <div>
+                <span class="review-tag">おひとり様カフェ利用</span>
+                <div class="review-stars" aria-label="評価 5つ星中5つ星">★★★★★</div>
+              </div>
+            </div>
+            <h3 class="review-title">「静かで落ち着いた雰囲気なので、一人でもゆったり過ごせました」</h3>
+            <p class="review-text">
+              子どもが学校に行っている間のリフレッシュに利用しています。自家焙煎のコーヒーは香りが豊かで雑味がなく、ブラックでも飲みやすかったです。スタッフの方の笑顔も温かく、毎月季節のタルトが変わるのが楽しみです。
+            </p>
+            <p class="review-author">袖ケ浦市在住・K.Y様（30代女性）</p>
+          </article>
+
+          <article class="review-card">
+            <div class="review-head">
+              <div class="review-avatar" aria-hidden="true">50代<br>女性</div>
+              <div>
+                <span class="review-tag">カフェ・テイクアウト</span>
+                <div class="review-stars" aria-label="評価 5つ星中5つ星">★★★★★</div>
+              </div>
+            </div>
+            <h3 class="review-title">「古民家の雰囲気が素敵！両親への手土産にタルトも購入しました」</h3>
+            <p class="review-text">
+              昔ながらの梁を活かした店内がとても落ち着きます。席の間隔にゆとりがあるので、周りの会話が気にならずゆっくり話せました。帰り際に家族へ季節のタルトをテイクアウトしましたが、甘すぎず大好評でした。
+            </p>
+            <p class="review-author">君津市在住・R.T様（50代女性）</p>
+          </article>
+        </div>
+        <p class="reviews-note">※掲載内容はデモ用の架空レビューです。実際のお店の評価・感想ではありません。</p>
+      </div>
+    </section>
+
+    <!-- 7. 店舗情報・アクセス -->
+    <section class="section" id="access">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-en">ACCESS &amp; INFO</span>
+          <h2 class="section-title">店舗情報・アクセス</h2>
+          <p class="section-desc">木更津東ICから車で約5分。広々とした専用駐車場を8台ご用意しております。</p>
+        </div>
+
+        <div class="access-grid">
+          <div class="access-info">
+            <dl class="info-table">
+              <div class="info-row">
+                <dt>店名</dt>
+                <dd>古民家カフェ こもれび</dd>
+              </div>
+              <div class="info-row">
+                <dt>住所</dt>
+                <dd>〒292-0038<br>千葉県木更津市ほたる野2-14-6<br><small class="muted">（※デモサイト用の架空住所です）</small></dd>
+              </div>
+              <div class="info-row">
+                <dt>アクセス</dt>
+                <dd>JR内房線「木更津駅」東口より車で約8分<br>館山自動車道「木更津北IC」より車で約6分</dd>
+              </div>
+              <div class="info-row">
+                <dt>営業時間</dt>
+                <dd>10:30〜17:30（L.O. 17:00）<br><small class="muted">※ランチタイム 11:00〜14:30</small></dd>
+              </div>
+              <div class="info-row">
+                <dt>定休日</dt>
+                <dd>火曜日・水曜日</dd>
+              </div>
+              <div class="info-row">
+                <dt>駐車場</dt>
+                <dd>専用駐車場 8台完備（店舗前・無料）</dd>
+              </div>
+              <div class="info-row">
+                <dt>電話番号</dt>
+                <dd><a href="tel:0438-00-1122" class="tel-link">0438-00-1122</a> <small class="muted">（デモ用番号）</small></dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="access-map-wrap">
+            <div class="map-frame">
+              <iframe
+                title="古民家カフェ こもれび 周辺地図（千葉県木更津市）"
+                src="https://maps.google.com/maps?q=%E6%9C%A8%E6%9B%B4%E6%B4%A5%E5%B8%82%E3%81%BB%E3%81%9F%E3%82%8B%E9%87%8E&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+              <div class="map-overlay-card">
+                <strong>専用駐車場 8台完備（店舗敷地内）</strong>
+                <span>大きな木製看板と暖簾（のれん）が目印です</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. お席のご予約・お問い合わせフォーム -->
+    <section class="section section-beige" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-en">RESERVATION</span>
+          <h2 class="section-title">お席のご予約・お問い合わせ</h2>
+          <p class="section-desc">ランチタイムは満席になることが多いため、事前のご予約をおすすめしております。</p>
+        </div>
+
+        <div class="form-card">
+          <form id="reservationForm" novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="name" class="form-label">お名前 <span class="req">必須</span></label>
+                <input type="text" id="name" name="name" class="form-input" placeholder="例：鈴木 花子" required>
+              </div>
+
+              <div class="form-group">
+                <label for="contactInfo" class="form-label">お電話番号 または メールアドレス <span class="req">必須</span></label>
+                <input type="text" id="contactInfo" name="contactInfo" class="form-input" placeholder="例：090-1234-5678" required>
+              </div>
+
+              <div class="form-group form-full">
+                <label for="course" class="form-label">ご希望のメニュー・プラン</label>
+                <select id="course" name="course" class="form-input">
+                  <option value="週替わり古民家ランチ＋選べるタルトセット（1,680円）">週替わり古民家ランチ＋選べるタルトセット（1,680円）</option>
+                  <option value="季節のタルト＆珈琲セット（1,180円）">季節のタルト＆珈琲セット（1,180円）</option>
+                  <option value="自家製キッシュプレート（1,350円）">自家製キッシュプレート（1,350円）</option>
+                  <option value="カフェ利用（席のみ予約）">カフェ利用（席のみ予約）</option>
+                  <option value="タルトお取り置き・テイクアウト相談">タルトお取り置き・テイクアウト相談</option>
+                </select>
+              </div>
+
+              <div class="form-group form-group-row">
+                <div>
+                  <label for="preferredDate" class="form-label">ご希望日 <span class="req">必須</span></label>
+                  <input type="date" id="preferredDate" name="preferredDate" class="form-input" required>
+                </div>
+                <div>
+                  <label for="preferredTime" class="form-label">ご希望時間帯</label>
+                  <select id="preferredTime" name="preferredTime" class="form-input">
+                    <option value="11:00〜（ランチ）">11:00〜（ランチ）</option>
+                    <option value="12:30〜（ランチ）">12:30〜（ランチ）</option>
+                    <option value="14:30〜（カフェ）">14:30〜（カフェ）</option>
+                    <option value="15:30〜（カフェ）">15:30〜（カフェ）</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group form-full">
+                <label for="message" class="form-label">ご利用人数・アレルギーやご要望など</label>
+                <textarea id="message" name="message" class="form-input form-textarea" rows="4" placeholder="例：大人2名、車1台で伺います。窓側の席が空いていれば希望します。"></textarea>
+              </div>
+            </div>
+
+            <div class="form-error" id="formError" role="alert" hidden></div>
+
+            <div class="form-submit-wrap">
+              <button type="submit" class="btn btn-accent btn-lg btn-submit">
+                この内容で予約リクエストを送る
+              </button>
+              <p class="form-note">※こちらは動作確認用のダミーフォームです。実際の送信・予約確定は行われません。</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-name">古民家カフェ こもれび</p>
+        <p class="footer-address">千葉県木更津市ほたる野2-14-6（専用駐車場8台）<br>営業時間 10:30〜17:30（火曜・水曜定休）</p>
+      </div>
+      <div class="footer-links">
+        <a href="#concerns">こんな方へ</a>
+        <a href="#reasons">3つのこだわり</a>
+        <a href="#menu">メニュー</a>
+        <a href="#owner">オーナー挨拶</a>
+        <a href="#access">アクセス</a>
+        <a href="#contact">お席予約</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 古民家カフェ こもれび（デモサイト）. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Floating Bottom CTA -->
+  <div class="floating-cta" role="region" aria-label="クイック予約バー">
+    <div class="floating-cta-inner">
+      <button type="button" class="cta-btn cta-line" id="lineCtaBtn">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/>
+        </svg>
+        <span>LINEでお席予約</span>
+      </button>
+      <a href="tel:0438-00-1122" class="cta-btn cta-tel" id="telCtaBtn">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+        </svg>
+        <span>電話する</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Demo Modal -->
+  <div class="modal-backdrop" id="demoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="閉じる">&times;</button>
+      <div class="modal-icon" id="modalIcon" aria-hidden="true">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#5C3A21" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+          <polyline points="22 4 12 14.01 9 11.01"/>
+        </svg>
+      </div>
+      <h3 class="modal-title" id="modalTitle">予約リクエストを受け付けました<span class="nowrap">（デモ表示）</span></h3>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-primary btn-block" id="modalOkBtn">閉じる</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
