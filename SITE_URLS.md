@@ -11,3 +11,4 @@
 | 古民家カフェ こもれび（カフェ） | 架空サンプル | `sites/cafe-komorebi/` | https://homepageweb.github.io/web-demos/sites/cafe-komorebi/ | 2026-11-27 |
 | HEAD SCAN TOKYO.ヘッドスパ専門店（ヘッドスパ） | 営業用仮デモ | `sites/demo-k7m3x9/` | https://homepageweb.github.io/web-demos/sites/demo-k7m3x9/ | 2026-11-30 |
 | HEAD SPA LUNA（ヘッドスパ） | 営業用仮デモ | `sites/demo-p4n8v2/` | https://homepageweb.github.io/web-demos/sites/demo-p4n8v2/ | 2026-12-04 |
+| 神納ひかり整骨院（整骨院・整体院） | 営業用仮デモ | `sites/demo-h5r9w4/` | https://homepageweb.github.io/web-demos/sites/demo-h5r9w4/ | 2026-12-14 |
